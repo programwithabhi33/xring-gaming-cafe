@@ -208,17 +208,18 @@ const whatsappUrl = `https://wa.me/${phone}?text=${bookingMessage}`;
                         </div>
                     </div>
                 </div>
+                <div class="services-heading">
+                    <h3>Choose your setup</h3>
+                    <span>THREE WAYS TO PLAY</span>
+                </div>
                 <div class="feature-row">
                     <article class="feature">
-                        <span class="feature-number">01</span>
-                        <span class="feature-icon" aria-hidden="true">
-                            ⌁
-                        </span>
+                        
+                        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 48 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 10h20c5 0 8 3 10 10l2 9c1 5-4 8-8 5l-8-6H18l-8 6c-4 3-9 0-8-5l2-9c2-7 5-10 10-10Z"/><path d="M14 17v10M9 22h10M34 19h.1M38 24h.1"/></svg></span>
                         <div>
-                            <h3>Find your flow</h3>
+                            <h3>PlayStation 5</h3>
                             <p>
-                                Settle in, choose your game, and get into the
-                                zone.
+                                Pick up a controller and get straight into the game.
                             </p>
                         </div>
                         <span class="feature-arrow" aria-hidden="true">
@@ -226,15 +227,12 @@ const whatsappUrl = `https://wa.me/${phone}?text=${bookingMessage}`;
                         </span>
                     </article>
                     <article class="feature">
-                        <span class="feature-number">02</span>
-                        <span class="feature-icon icon-pink" aria-hidden="true">
-                            ✳
-                        </span>
+                        
+                        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 48 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="38" height="25" rx="2"/><path d="M24 28v5M17 33h14M10 37h28M14 35v2M19 35v2M24 35v2M29 35v2M34 35v2"/></svg></span>
                         <div>
-                            <h3>Bring the crew</h3>
+                            <h3>PC gaming</h3>
                             <p>
-                                Better games, louder laughs, unforgettable
-                                rematches.
+                                Settle in for a focused session at the keyboard.
                             </p>
                         </div>
                         <span class="feature-arrow" aria-hidden="true">
@@ -242,17 +240,12 @@ const whatsappUrl = `https://wa.me/${phone}?text=${bookingMessage}`;
                         </span>
                     </article>
                     <article class="feature">
-                        <span class="feature-number">03</span>
-                        <span
-                            class="feature-icon icon-orange"
-                            aria-hidden="true"
-                        >
-                            ◉
-                        </span>
+                        
+                        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 48 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="18" r="14"/><circle cx="24" cy="18" r="4"/><path d="M10 17h9M29 17h9M24 22v10M15 29l5-7M33 29l-5-7"/></svg></span>
                         <div>
-                            <h3>Make it a night</h3>
+                            <h3>Racing wheel</h3>
                             <p>
-                                Drop in around Antop Hill and play at your pace.
+                                Take the wheel and put yourself in the driver’s seat.
                             </p>
                         </div>
                         <span class="feature-arrow" aria-hidden="true">
@@ -867,21 +860,41 @@ const whatsappUrl = `https://wa.me/${phone}?text=${bookingMessage}`;
     .visual-sticker b {
         font-size: 19px;
     }
+    .services-heading {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 16px;
+        margin-top: 72px;
+        margin-bottom: 18px;
+    }
+    .services-heading h3 {
+        margin: 0;
+        font-size: 25px;
+        font-weight: 500;
+        letter-spacing: -0.06em;
+    }
+    .services-heading span {
+        color: var(--muted);
+        font: 10px var(--mono);
+        letter-spacing: 0.1em;
+    }
     .feature-row {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        margin-top: 91px;
+        margin-top: 0;
         border-top: 1px solid var(--line);
         border-bottom: 1px solid var(--line);
     }
     .feature {
         position: relative;
         min-height: 145px;
-        padding: 27px 25px 24px 45px;
+        padding: 24px 22px 24px 20px;
         border-right: 1px solid var(--line);
         display: grid;
         grid-template-columns: 44px 1fr 18px;
-        grid-template-rows: 25px 1fr;
+        grid-template-rows: 1fr;
+        align-items: center;
         column-gap: 10px;
     }
     .feature:first-child {
@@ -899,9 +912,22 @@ const whatsappUrl = `https://wa.me/${phone}?text=${bookingMessage}`;
     }
     .feature-icon {
         grid-column: 1;
-        grid-row: 1/3;
-        font-size: 24px;
-        color: #819033;
+        grid-row: 1;
+        display: block;
+        width: 38px;
+        height: 38px;
+        color: #778a2d;
+    }
+    .feature-icon svg {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+    .feature:nth-child(2) .feature-icon {
+        color: #d47a78;
+    }
+    .feature:nth-child(3) .feature-icon {
+        color: #c77942;
     }
     .icon-pink {
         color: #e8817d;
@@ -1491,18 +1517,28 @@ const whatsappUrl = `https://wa.me/${phone}?text=${bookingMessage}`;
         }
         .feature-row {
             grid-template-columns: 1fr;
-            margin-top: 55px;
+            margin-top: 0;
+        }
+        .services-heading {
+            margin-top: 48px;
+            margin-bottom: 14px;
+        }
+        .services-heading h3 {
+            font-size: 23px;
+        }
+        .services-heading span {
+            font-size: 8px;
         }
         .feature {
             min-height: 105px;
             border-right: 0;
             border-bottom: 1px solid var(--line);
-            padding: 22px 16px 18px 42px;
-            grid-template-columns: 40px 1fr 20px;
-            grid-template-rows: 24px 1fr;
+            padding: 18px 16px;
+            grid-template-columns: 42px 1fr 20px;
+            grid-template-rows: 1fr;
         }
         .feature:first-child {
-            padding-left: 42px;
+            padding-left: 16px;
         }
         .feature:last-child {
             border-bottom: 0;
@@ -1512,7 +1548,8 @@ const whatsappUrl = `https://wa.me/${phone}?text=${bookingMessage}`;
             top: 27px;
         }
         .feature-icon {
-            font-size: 21px;
+            width: 34px;
+            height: 34px;
         }
         .feature h3 {
             font-size: 15px;
